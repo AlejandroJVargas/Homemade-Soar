@@ -1,0 +1,50 @@
+2026-06-14 14:00:01 - IP: 190.110.25.42 - LOGIN_SUCCESS - Usuario: alejandro
+2026-06-14 14:00:05 - IP: 190.110.25.42 - GET /inicio - HTTP 200 - Navegacion normal
+2026-06-14 14:00:12 - IP: 190.110.25.42 - GET /estudio-juridico/contacto - HTTP 200
+2026-06-14 14:01:45 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:01:48 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:01:50 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:01:53 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:02:10 - IP: 200.55.120.4 - GET /index.html - HTTP 200 - Cliente de Cordoba
+2026-06-14 14:02:15 - IP: 200.55.120.4 - GET /css/estilos.css - HTTP 200
+2026-06-14 14:02:18 - IP: 200.55.120.4 - GET /js/main.js - HTTP 200
+2026-06-14 14:03:02 - IP: 190.110.25.42 - GET /logout - HTTP 200 - Sesion cerrada
+2026-06-14 14:05:22 - IP: 34.200.50.110 - GET /api/v1/status - HTTP 200 - Bot de Google
+2026-06-14 14:10:00 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:10:02 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:10:05 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:10:07 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:10:10 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:10:12 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:12:30 - IP: 201.231.45.5 - GET / - HTTP 200 - Usuario leyendo web
+2026-06-14 14:14:15 - IP: 45.138.89.24 - GET /wp-admin.php - HTTP 404 - Escaneo de vulnerabilidades
+2026-06-14 14:14:18 - IP: 45.138.89.24 - GET /phpmyadmin/ - HTTP 404 - Buscando base de datos
+2026-06-14 14:20:01 - IP: 200.55.120.4 - LOGIN_SUCCESS - Usuario: marta
+2026-06-14 14:20:45 - IP: 200.55.120.4 - GET /panel/escritos - HTTP 200
+2026-06-14 14:22:12 - IP: 200.55.120.4 - POST /panel/subir-pdf - HTTP 200
+2026-06-14 14:30:00 - IP: 185.220.101.5 - GET /imagenes/logo.png - HTTP 200
+2026-06-14 14:35:18 - IP: 8.8.8.8 - GET /dns-check - HTTP 200 - Ping de Google DNS
+2026-06-14 14:40:22 - IP: 109.234.160.33 - GET /?id=1'-- - HTTP 403 - Intento de SQL Injection
+2026-06-14 14:45:10 - IP: 190.245.12.88 - GET / - HTTP 200 - Visita desde Buenos Aires
+2026-06-14 14:45:30 - IP: 190.245.12.88 - GET /blog/noticias - HTTP 200
+2026-06-14 14:50:00 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 14:55:12 - IP: 200.55.120.4 - GET /logout - HTTP 200
+2026-06-14 15:01:00 - IP: 61.135.168.22 - GET /robots.txt - HTTP 200
+2026-06-14 15:05:40 - IP: 192.168.1.1 - GET /gateway - HTTP 404 - Ruido de red interna
+2026-06-14 15:10:15 - IP: 195.154.122.99 - GET /config.bak - HTTP 404 - Buscando backups expuestos
+2026-06-14 15:15:22 - IP: 190.245.12.88 - GET /contacto - HTTP 200
+2026-06-14 15:16:05 - IP: 190.245.12.88 - POST /enviar-mensaje - HTTP 200
+2026-06-14 15:22:14 - IP: 5.39.210.14 - GET /admin/ - HTTP 403 - Acceso no autorizado
+2026-06-14 15:30:45 - IP: 201.231.45.5 - GET /precios - HTTP 200
+2026-06-14 15:32:10 - IP: 201.231.45.5 - GET /preguntas-frecuentes - HTTP 200
+2026-06-14 15:40:00 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 15:42:19 - IP: 46.101.211.54 - GET /api/v2/users - HTTP 401 - Intento sin token
+2026-06-14 15:45:00 - IP: 190.110.25.42 - GET / - HTTP 200
+2026-06-14 15:48:33 - IP: 190.110.25.42 - GET /favicon.ico - HTTP 200
+2026-06-14 15:50:11 - IP: 216.58.202.142 - GET /maps - HTTP 200
+2026-06-14 15:52:40 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 15:53:10 - IP: 185.220.101.5 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 15:55:00 - IP: 190.245.12.88 - GET /gracias - HTTP 200
+2026-06-14 15:57:12 - IP: 8.8.4.4 - GET /status - HTTP 200
+2026-06-14 15:59:00 - IP: 61.135.168.22 - LOGIN_FAILED - Contrasena incorrecta
+2026-06-14 15:59:59 - IP: 190.110.25.42 - GET /final - HTTP 200

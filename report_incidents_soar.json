@@ -1,0 +1,18 @@
+[
+    {
+        "threat_ip": "185.220.101.5",
+        "tries": 8,
+        "country": "Germany",
+        "isp": "Stiftung Erneuerbare Freiheit",
+        "block_date": "2026-06-14 17:53:56",
+        "action": "DROP_TRAFFIC_FIREWALL"
+    },
+    {
+        "threat_ip": "61.135.168.22",
+        "tries": 7,
+        "country": "China",
+        "isp": "China Unicom Beijing Province Network",
+        "block_date": "2026-06-14 17:53:56",
+        "action": "DROP_TRAFFIC_FIREWALL"
+    }
+]
